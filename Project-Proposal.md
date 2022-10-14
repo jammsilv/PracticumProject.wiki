@@ -26,6 +26,8 @@ The purpose of this project would be to make a system that would allow for indiv
 
 
 The main part of this project would be to create an interface that, once interacted with, could allow users to add an image or a group of images into a file. Inside this file, you would be able to add notes to the image that could have one of two functions to them. The note themselves could just be plain text that the user can add to something, like a textbox, or it could be a predetermined symbol that would be included in the project. If time is of the essence or if this functionality would not necessarily be possible, it could also be appended to the side as different notes that would be taken on the image the page is currently on. One of the other functionalities of the program would be to allow users to link different images to each other, allowing for one to “jump” to the next image using one of the symbols as a button of sorts. The program would also need to be able to save the data so that it can be worked on and stopped whenever the user needs to be finished, and will not be lost every time the user closes the program. The user should also be able to load a program that they have saved or received from someone else using the program, allowing for quick access to the contents of the file. Upon creation of a new file, the user would be prompted for what they would want to name the file, allowing for it to be called whatever the user desires. If no name is given, a default option would be used in place of the user’s input. The very basic program should:
+
+
 •  Store user information and retrieve user information  
 •  Allow an image to be uploaded  
 •  Allow for notes to be added to an image  
