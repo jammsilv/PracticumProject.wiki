@@ -31,6 +31,8 @@ The main part of this project would be to create an interface that, once interac
 •  Store user information and retrieve user information  
 •  Allow an image to be uploaded  
 •  Allow for notes to be added to an image  
+
+
 Most other features I would want to include if I had the time to do so, although all the ones I mention above I would love to add to the product to make it the coolest thing I’ve made yet.
 
 # Constraints
