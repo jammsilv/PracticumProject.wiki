@@ -7,17 +7,17 @@ The purpose of this project would be to make a system that would allow for indiv
 
 # Functional Description
 
-## Must Haves
+### Must Haves
 •  Image adding functionality  
 •  Ability to save/load  
 •  Ability to add notes   
 •  Be able to append notes along the side of the window  
-## Would Like to Haves
+### Would Like to Haves
 •  Ability to add multiple images into one active map  
 •  Ability to link notes together to create “doors”, so to speak  
 •  Ability to switch between text and the button like “doors”  
 •  The ability to use the ROM of Pokemon Emerald to automatically grab the map  
-## If Time Allows
+### If Time Allows
 •  Make sure files allow for work to be usable across computers  
 •  Any customization options  
 •  The ability to use the ROM of all compatible wrap randomizer games to automatically grab the map to be used in the program  
@@ -37,15 +37,15 @@ In terms of constraints, available resources will likely be limited to my own ex
 The type of users who will use this program would likely be people who are trying to play the Pokémon entrance randomizer mod and want some way to track which entrance leads to which place, but if a more general approach is implemented in tandem, I could see this also being useful for classwork or education as well.
 
 
-## Major constraints
+### Major constraints
 •  Experience with whatever language is being used for the project   
 •  Getting a functional GUI working (or webpage, depending on what route is taken)  
 •  Making sure that the program isn’t too intensive so that it will work on most browsers without an issue   
-## Minor constraints
+### Minor constraints
 •  Some users may find the amount of customization, if the time isn’t there, restricting and could lead to some problems with that.  
 •  Project would like to have a finished prototype (or product) completed by the end of the school year, but this is technically not a hard limit  
 •  Any additional functionality concerning features that could be added (such as grabbing maps from the rom files of the games) could further increase the complexity of the assignment, making it more difficult to progress towards finishing  
-## Non-issues
+### Non-issues
 •  Working with outside systems should not be a problem, but if functionality to work with the rom files of games is added then that could need an outside system to read the file and get the information from it  
 •  Any visual flair that would be nice to be added to program should be fine to put off until the main part of the system is done  
 •  The cost of the program to keep running should be nonexistent with how I plan on working on this, but if that changes it would be surprising to me  
