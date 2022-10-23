@@ -1,9 +1,26 @@
 # Introduction 
 ### System Overview
+The purpose of this project would be to make a system that would allow for individuals to upload an image and then be able to add notes to it, either using symbols as placeholders that, when clicked upon, could be either interacted with or expand out what is contained within the note. The main audience for this project, at least, what I am intending this to be used for, would be for Pokemon Entrance Randomizer1 mods, which are for older pokemon games and shuffle around where doors take you, allowing for a new experience playing the game while also acting as a maze of sorts. The reason why this project needs to be made is to solve the issue of being able to keep track of all these random entrances, as being able to remember what sequence of doors to take to get to a particular area can be quite challenging when there are multiple like it. By using a program like this, it would make the process for beating the game much easier while still forcing the player to go around and discover the paths on their own, keeping the mystery the mod seeks to create. However, I could also see this project (if done in this more general scope) being possibly useful in classrooms or assignments, as one could try to use the program to take different images and then put icons that link to other images within on it, or contain data about it. One such example would be an assignment that requires someone to label different parts of the brain, which one could type out each part and then assign it to a different piece of the image. Currently, there are no stakeholders for the project, as it was something that I came up with on my own after doing more thinking on the general idea. In terms of whether the intention of this project would be to make a fully functional application or just to construct a prototype, I would hope to make the program fully functional, but if I end up reaching a time crunch then I may resort to making a prototype project that I would be able to use as a basis to work off of later down the line.  
 ### Human Resources 
-### Business Context
+The potential users that may be consulted for the making of this program would be people who use the map randomizer for Pokemon Emerald, as they would have a decent idea as to what should be included/would be helpful when trying to navigate something as difficult as this.
 # User Requirements
 ### User Objectives
+#### Must Haves 
+• Image adding functionality 
+• Ability to save/load, so data can be stored and then accessed again at a later time 
+• Ability to add notes, so that info can be stored alongside the image currently being selected 
+• Be able to append notes along the side of the window, would likely be used if doors werent enough or were unable to be added to the program 
+#### Would Like to Haves 
+• Ability to add multiple images into one active map (map would be a container, with the images being displayed) 
+• Ability to link notes together to create “doors”, possibly through a drop down menu of all existing doors, organized by images 
+• Ability to switch between text and the button like “doors”, so labels could be added to the images 
+• The ability to use the rom of pokemon emerald to automatically grab the map (This I'm on the fence about, as the other programs that I saw do a similar function to this had the images added themselves, rather than directly grabbing the map from the files. I will look into it more, but I may abandon this function as it could prove too expansive for the scope of the project) 
+#### If Time Allows 
+• Make sure files allow for work to be usable across computers, so if the file were to be taken from one computer to another the program would work without fault 
+• Any customization options (This would include stuff like changing the font, adding a background, light/dark mode, increasing font size, stuff that helps the user shape the experience to their will) 
+• The ability to use the rom of all compatible wrap randomizer games to automatically grab the map to be used in the program (See above about Pokemon Emerald map grabbing for more info) 
+• Allow the program to be fully functional (Hopefully a demo program will be done by the end of next semester which should be doable) 
+• Making the project mobile friendly (May not be feasible depending on time span) 
 ### Similar System Information
 ### User Characteristics 
 # Functional Requirements
