@@ -22,7 +22,9 @@ The potential users that may be consulted for the making of this program would b
 • Allow the program to be fully functional (Hopefully a demo program will be done by the end of next semester which should be doable)  
 • Making the project mobile friendly (May not be feasible depending on time span)  
 ### Similar System Information
+Based on the wording of this section, there is no other system that this should be interacting with to function, as it should be a standalone program. Now, if functionality for reading the rom and creating a map from it were to be added, then some outside program may be needed to interface with the program as I am not sure how feasible it is to make a map from the rom data over just uploading a picture to use for it instead. Other than that situation, I cannot foresee many scenarios where this would need to interface using another program or being a part of another program.  
 ### User Characteristics 
+
 # Functional Requirements
 # Interface Requirements
 ### User Interfaces
