@@ -28,31 +28,31 @@ The user characteristics are fairly lax overall, as the program is being made wi
 # Functional Requirements
 ### Adding Images
 • Description  
-The user should be able to upload an image to the program and the program should be able to use it for the map creation.
+The user should be able to upload an image to the program and the program should be able to use it for the map creation.  
 • Inputs  
-An image type file from the user's device.
+An image type file from the user's device.  
 • Outputs  
-No output needed, as it will only be used by the program.
+No output needed, as it will only be used by the program.  
 • Criticality  
-Given this is the main idea of the program, it is extremely critical.
+Given this is the main idea of the program, it is extremely critical.  
 • Risks  
-As far as I can see, there would not be any major risks.
+As far as I can see, there would not be any major risks.  
 • Dependencies  
-This functionality will likely depend on the ability to save/load data.
+This functionality will likely depend on the ability to save/load data.  
 ### Adding Multiple Images to the Same Map
 • Description  
-The user should be able to add multiple images to a single map, allowing for multiple areas to be kept track of and linked to
+The user should be able to add multiple images to a single map, allowing for multiple areas to be kept track of and linked to.  
 • Inputs  
-The addition of another image to a map containing an image already
-Any "doors" or labels
+The addition of another image to a map containing an image already.  
+Any "doors" or labels.  
 • Outputs  
-A map with multiple images in it, linked in the proper ways if done so.
+A map with multiple images in it, linked in the proper ways if done so.  
 • Criticality  
-Since the program would need to function with multiple areas of the game, having multiple images would also be a critical requirement.
+Since the program would need to function with multiple areas of the game, having multiple images would also be a critical requirement.  
 • Risks  
-Not too many risks that I can think of, but there could be mixups in information if something were to get corrupted or an invalid response/file is given.
+Not too many risks that I can think of, but there could be mix-ups in information if something were to get corrupted or an invalid response/file is given.  
 • Dependencies  
-Depends on the previous function of being able to add images.
+Depends on the previous function of being able to add images.  
 ### Being Able to Save/Load Progress
 • Description  
 
