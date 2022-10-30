@@ -24,8 +24,43 @@ The potential users that may be consulted for the making of this program would b
 ### Similar System Information
 Based on the wording of this section, there is no other system that this should be interacting with to function, as it should be a standalone program. Now, if functionality for reading the rom and creating a map from it were to be added, then some outside program may be needed to interface with the program as I am not sure how feasible it is to make a map from the rom data over just uploading a picture to use for it instead. Other than that situation, I cannot foresee many scenarios where this would need to interface using another program or being a part of another program.  
 ### User Characteristics 
-
+The user characteristics are fairly lax overall, as the program is being made with a focus on people who are able to operate programs but not necessarily need super in depth knowledge on computers for it to function well. The main thing that would be tricky would be the actual playthrough of the game, rather than the operation of this program (optimally).
 # Functional Requirements
+### Adding Images
+#### Description
+#### Inputs
+#### Outputs
+#### Criticality
+#### Risks
+#### Dependencies
+### Adding Multiple Images to the Same Map
+#### Description
+#### Inputs
+#### Outputs
+#### Criticality
+#### Risks
+#### Dependencies
+### Being Able to Save/Load Progress
+#### Description
+#### Inputs
+#### Outputs
+#### Criticality
+#### Risks
+#### Dependencies
+### Adding Notes
+#### Description
+#### Inputs
+#### Outputs
+#### Criticality
+#### Risks
+#### Dependencies
+### Adding Labels
+#### Description
+#### Inputs
+#### Outputs
+#### Criticality
+#### Risks
+#### Dependencies
 # Interface Requirements
 ### User Interfaces
 ### Hardware Interfaces
