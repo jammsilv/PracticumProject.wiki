@@ -27,40 +27,71 @@ Based on the wording of this section, there is no other system that this should 
 The user characteristics are fairly lax overall, as the program is being made with a focus on people who are able to operate programs but not necessarily need super in depth knowledge on computers for it to function well. The main thing that would be tricky would be the actual playthrough of the game, rather than the operation of this program (optimally).
 # Functional Requirements
 ### Adding Images
-#### Description
-#### Inputs
-#### Outputs
-#### Criticality
-#### Risks
-#### Dependencies
+• Description  
+The user should be able to upload an image to the program and the program should be able to use it for the map creation.
+• Inputs  
+An image type file from the user's device.
+• Outputs  
+No output needed, as it will only be used by the program.
+• Criticality  
+Given this is the main idea of the program, it is extremely critical.
+• Risks  
+As far as I can see, there would not be any major risks.
+• Dependencies  
+This functionality will likely depend on the ability to save/load data.
 ### Adding Multiple Images to the Same Map
-#### Description
-#### Inputs
-#### Outputs
-#### Criticality
-#### Risks
-#### Dependencies
+• Description  
+The user should be able to add multiple images to a single map, allowing for multiple areas to be kept track of and linked to
+• Inputs  
+The addition of another image to a map containing an image already
+Any "doors" or labels
+• Outputs  
+A map with multiple images in it, linked in the proper ways if done so.
+• Criticality  
+Since the program would need to function with multiple areas of the game, having multiple images would also be a critical requirement.
+• Risks  
+Not too many risks that I can think of, but there could be mixups in information if something were to get corrupted or an invalid response/file is given.
+• Dependencies  
+Depends on the previous function of being able to add images.
 ### Being Able to Save/Load Progress
-#### Description
-#### Inputs
-#### Outputs
-#### Criticality
-#### Risks
-#### Dependencies
+• Description  
+
+• Inputs  
+
+• Outputs  
+
+• Criticality  
+
+• Risks  
+
+• Dependencies  
+
 ### Adding Notes
-#### Description
-#### Inputs
-#### Outputs
-#### Criticality
-#### Risks
-#### Dependencies
+• Description  
+
+• Inputs  
+
+• Outputs  
+
+• Criticality  
+
+• Risks  
+
+• Dependencies  
+
 ### Adding Labels
-#### Description
-#### Inputs
-#### Outputs
-#### Criticality
-#### Risks
-#### Dependencies
+• Description  
+
+• Inputs  
+
+• Outputs  
+
+• Criticality  
+
+• Risks  
+
+• Dependencies  
+
 # Interface Requirements
 ### User Interfaces
 ### Hardware Interfaces
