@@ -55,17 +55,18 @@ Not too many risks that I can think of, but there could be mix-ups in informatio
 Depends on the previous function of being able to add images.  
 ### Being Able to Save/Load Progress
 • Description  
-
+The user should be able to save the current progress of the map (images, notes, doors, labels, etc.) and output to a file, which can then be loaded back up and started back from where progress was left off.  
 • Inputs  
-
+Input file for loading (not required for output)
+Access to notes, doors, labels, and images so they can be output.  
 • Outputs  
-
+A file that contains all the required data to continue progress on a map after loading the file back into the program.  
 • Criticality  
-
+Critical to the program's success as the main point of the program is to be able to be used even if time is limited, so that people can stop and come back later.  
 • Risks  
-
+Saving/Loading can cause issues such as a corruption to a save file if something were to go wrong in the saving progress, which could cause a problem.  
 • Dependencies  
-
+Depends on the addition of images, notes, labels, doors, and the addition of multiple images.  
 ### Adding Notes
 • Description  
 
