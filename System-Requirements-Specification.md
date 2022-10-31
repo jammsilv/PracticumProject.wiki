@@ -53,6 +53,20 @@ Since the program would need to function with multiple areas of the game, having
 Not too many risks that I can think of, but there could be mix-ups in information if something were to get corrupted or an invalid response/file is given.  
 • Dependencies  
 Depends on the previous function of being able to add images.  
+### Adding Doors
+• Description  
+The user should be able to add a door to the map that can be interacted with, and lead to other parts of the map for the purpose of recording where it goes. The door should also be able to be given a label displaying where it goes either constantly, or when hovered over.
+• Inputs
+Text Input from the user  
+The output location of the door on the second map  
+• Outputs  
+Two doors on separate maps that are linked to one another, have labels, and are able to be moved if needed  
+• Criticality  
+This is critical as it is one of the core features of this program
+• Risks  
+Not taking proper precaution with the linking process or with the saving of this data could lead to major issues  
+• Dependencies  
+Depends on the existence of a main map and two separate images representing different areas  
 ### Being Able to Save/Load Progress
 • Description  
 The user should be able to save the current progress of the map (images, notes, doors, labels, etc.) and output to a file, which can then be loaded back up and started back from where progress was left off.  
@@ -69,35 +83,39 @@ Saving/Loading can cause issues such as a corruption to a save file if something
 Depends on the addition of images, notes, labels, doors, and the addition of multiple images.  
 ### Adding Notes
 • Description  
-
+The user should be able to add notes to the current map, describing any current things of note that they want to record for the next session, or just to keep track of things in words  
 • Inputs  
-
+User text  
 • Outputs  
-
+No output needed  
 • Criticality  
-
+Not super critical, but it would be nice as remembering stuff can be difficult in randomizers of this nature  
 • Risks  
-
+No major risks I can think of currently  
 • Dependencies  
-
+Dependent on the ability to save/load, as it would need to be compatible with that. Also depends on the existence of a map  
 ### Adding Labels
 • Description  
-
+The user should be able to create labels that go on the map so that different things can be described with text if it is necessary
 • Inputs  
-
+Text from the user  
 • Outputs  
-
+A label on the map that displays the text entered  
 • Criticality  
-
+Not incredibly critical, mainly just used as a cosmetic look if the user wanted labels to put on the map for clarity
 • Risks  
-
+Could be errors with placement if something were to corrupt when saving or loading
 • Dependencies  
-
+Depends on saving/loading as it would need to be reloaded every time a save is loaded, as well as being saved in the correct way. Also depends on the existence of a map  
 # Interface Requirements
-### User Interfaces
-### Hardware Interfaces
-### Communications Interfaces
-### Software Interfaces
+### User Interfaces  
+A GUI would be necessary for the main screen of the application, and possibly a text based interface for the purpose of entering in notes.  
+### Hardware Interfaces  
+As far as I am aware, no hardware interfaces should be needed for this program to function.  
+### Communications Interfaces  
+The program would need an internet connection to be used as it is likely going to be web based, but aside from that it should not need any other network connections.  
+### Software Interfaces  
+Depending on how I want to approach this project, there should not be any major servers or databases that need to be interacted with, other than possibly storing default images in the program itself to be used with the program if the user does not have/does not want to submit their own.  
 # Non-Functional Requirements
 ### Hardware Constraints
 ### Performance Requirements
