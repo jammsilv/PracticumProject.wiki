@@ -141,5 +141,10 @@ The software development environment will likely be Visual Studio or some equiva
 ### State Machine Diagram  
 ![image](https://user-images.githubusercontent.com/78099617/199148100-5f2f685b-25b8-4088-ab7d-8babd8acbdd1.png)
 # Operational Scenarios  
-
+### Scenario One  
+A user opens the webpage and clicks on the "Create New" option on the main screen. They then type in the name of the map that they want to have it saved as, as well as choosing to upload there own images for the map creation process. Once the creation process finishes, they are sitting on the main screen with the map with the options to add a door, a label, and to open up the side panel for notes to be added. After adding a couple doors, labels, and some notes, the user saves the file and closes the webpage.  
+### Scenario Two  
+A user opens the webpage and clicks on the "Load File" option on the main screen. They then select the file that they want to use for the loading process, and then the webpage pulls up the progress they had filled out from saving the file. The user adds some new doors, some more notes, and a couple labels to different parts to the map, and then save to a file for later use. They then close the webpage.  
+*I do not know if these will suffice for scenarios, but they were what I could think of at the time of writing. They can be revised later and fleshed out if need be.  
 # Appendices  
+1. Pokemon Map Randomizer - A randomizer in which the entrances of the game (doors, caves, holes, etc.) lead to a new area by shuffling the end points of said entrances. This can lead to a door opening up into a cave or even a hole in the ground dropping you inside of a building.
