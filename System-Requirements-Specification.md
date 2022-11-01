@@ -136,5 +136,10 @@ I believe the main constraint when it comes to the forward or backwards compatib
 ### Development Process Constraints  
 The software development environment will likely be Visual Studio or some equivalent IDE, with a focus being made on web based development of the software and possibly a desktop version for testing/a side release. This testing version would be made for Windows, MacOS, and Linux, assuming it gets a side release, otherwise it would be mainly developed for Windows due to ease of testing. The IDE does not have to be Visual Studio, so if a better alternative is found or is suggested, then that may be used instead.  
 # System Models  
+### Data Flow Model  
+![image](https://user-images.githubusercontent.com/78099617/199146740-8ae61514-200f-45b8-9afe-b3a6e6101a46.png)
+### State Machine Diagram  
+![image](https://user-images.githubusercontent.com/78099617/199148100-5f2f685b-25b8-4088-ab7d-8babd8acbdd1.png)
 # Operational Scenarios  
+
 # Appendices  
