@@ -7,12 +7,12 @@ The potential users that may be consulted for the making of this program would b
 ### User Objectives
 #### Must Haves  
 • Image adding functionality  
-• Ability to save/load, so data can be stored and then accessed again at a later time  
+• Ability to save/load locally, so data can be saved and then accessed again at a later time  
 • Ability to add notes, so that info can be stored alongside the image currently being selected  
-• Be able to append notes along the side of the window, would likely be used if doors werent enough or were unable to be added to the program  
+• Be able to append notes along the side of the window, would likely be used if doors weren't enough or were unable to be added to the program  
 #### Would Like to Haves  
 • Ability to add multiple images into one active map (map would be a container, with the images being displayed)  
-• Ability to link notes together to create “doors”, possibly through a drop down menu of all existing doors, organized by images  
+• Ability to link images together through “doors”, allowing for easy switching of images  
 • Ability to switch between text and the button like “doors”, so labels could be added to the images  
 • The ability to use the rom of pokemon emerald to automatically grab the map (This I'm on the fence about, as the other programs that I saw do a similar function to this had the images added themselves, rather than directly grabbing the map from the files. I will look into it more, but I may abandon this function as it could prove too expansive for the scope of the project)  
 #### If Time Allows  
@@ -153,3 +153,9 @@ A user opens the webpage and clicks on the "Load File" option on the main screen
 I am unsure if I want to add a database to this project, so I may try to find some other way to go about the usage of images that would not require them to be stored. I am mostly viewing it from the perspective of "I'm not sure where the database would need to be set up, I don't know if the images would need to be stored there long term anyways, and user authentication would slow down the process to use the program." I'm really hesitant to use databases because I felt like I was barely staying afloat in the Databases course last semester, with it adding a fair amount of stress in trying to figure out what was going on in the diagrams and setting it up.  
  When I was thinking of how to go about this project, I came across a tracker that was basically the thing I wanted to create, but more specialized for the game I had in mind. It can be found at [this link](https://sekii.gitlab.io/pokemon-tracker/), and seems to be a really effective/fleshed out version of what I would want to make. The main thing I liked about it was that it does not require any registering or anything, so using it is relatively easy. Because this project I am working on would involve the uploading/use of images from a person's computer, I have been thinking about ways that you could have them paired into a singular directory when the map is saved, as well as how all the links would work with one another. For your point about adding notes, I've actually been testing something similar to that at the current moment, with the coordinates placing a button on where the map is clicked (still in testing, but it is a work in progress).  
 You also mention something about randomizer integration in your analysis of the current data within this page, but the more I have thought about the randomizer in relation to this project it would not be necessary to have the randomizer interface with the project. I say this because the randomizer itself would not be interfacing with the project, it would be the GBA Emulator interacting with it, as you would have to use some sort of rendering to grab the map from the games and then draw the map up so that it was usable for the program. I do not know if that would be a viable option, as it could add a lot of extra time just trying to get that functionality to work. If you need me to explain it a bit more than I have here, I can do that as well.  
+
+# **Revisions: 1/28/2023**
+* [User Objectives](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-objectives) Revised objectives to refer to data being saved locally for clarity   
+* [Would Like to Haves](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
+* [If Time Allows](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
+* [User Characteristics](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification$user-characteristics) Made wording more professional
