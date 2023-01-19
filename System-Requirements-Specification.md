@@ -155,7 +155,13 @@ I am unsure if I want to add a database to this project, so I may try to find so
 You also mention something about randomizer integration in your analysis of the current data within this page, but the more I have thought about the randomizer in relation to this project it would not be necessary to have the randomizer interface with the project. I say this because the randomizer itself would not be interfacing with the project, it would be the GBA Emulator interacting with it, as you would have to use some sort of rendering to grab the map from the games and then draw the map up so that it was usable for the program. I do not know if that would be a viable option, as it could add a lot of extra time just trying to get that functionality to work. If you need me to explain it a bit more than I have here, I can do that as well.  
 
 # **Revisions: 1/28/2023**
-* [User Objectives](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-objectives) Revised objectives to refer to data being saved locally for clarity   
-* [Would Like to Haves](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
-* [If Time Allows](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
-* [User Characteristics](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification$user-characteristics) Made wording more professional
+* [User Objectives:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-objectives) Revised objectives to refer to data being saved locally for clarity   
+* [Would Like to Haves:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
+* [If Time Allows:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
+* [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification$user-characteristics) Made wording more professional
+* [Communications Interface:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
+* [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
+* [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
+* [Portability:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
+* [Extensibility:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
+* [Development Process Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
