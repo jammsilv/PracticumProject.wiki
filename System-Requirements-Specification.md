@@ -158,10 +158,10 @@ You also mention something about randomizer integration in your analysis of the 
 * [User Objectives:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-objectives) Revised objectives to refer to data being saved locally for clarity   
 * [Would Like to Haves:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
 * [If Time Allows:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
-* [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-characteristics) Made wording more professional
-* [Communications Interfaces:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#communications-interfaces)
-* [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#hardware-constraints)
-* [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#maintenance)
-* [Portability:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#portability)
-* [Extensibility:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#extensibility)
-* [Development Process Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#development-process-constraints)
+* [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-characteristics) Made wording more professional    
+* [Communications Interfaces:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#communications-interfaces) Revised to reflect the change to a more 'desktop oriented' program    
+* [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#hardware-constraints) Revised to reflect the change to a more 'desktop oriented' program    
+* [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#maintenance) Clarified wording for a more concise message    
+* [Portability:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#portability) Revised to reflect the change to a more 'desktop oriented' program    
+* [Extensibility:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#extensibility) Revised to address the possibility of version changes affecting the program in terms of a desktop app, rather than a web app
+* [Development Process Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#development-process-constraints) Revised to reflect the change to a more 'desktop oriented' program and added the possibility of using IntelliJ for the main IDE
