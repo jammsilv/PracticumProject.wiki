@@ -158,7 +158,7 @@ You also mention something about randomizer integration in your analysis of the 
 * [User Objectives:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-objectives) Revised objectives to refer to data being saved locally for clarity   
 * [Would Like to Haves:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
 * [If Time Allows:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
-* [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification$user-characteristics) Made wording more professional
+* [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-characteristics) Made wording more professional
 * [Communications Interface:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
 * [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
 * [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
