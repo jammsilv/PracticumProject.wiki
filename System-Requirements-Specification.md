@@ -159,7 +159,7 @@ You also mention something about randomizer integration in your analysis of the 
 * [Would Like to Haves:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
 * [If Time Allows:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
 * [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-characteristics) Made wording more professional
-* [Communications Interface:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#communications-interface)
+* [Communications Interfaces:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#communications-interfaces)
 * [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#hardware-constraints)
 * [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#maintenance)
 * [Portability:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#portability)
