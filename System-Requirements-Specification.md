@@ -134,7 +134,7 @@ The program should at the minimum support Windows, with further support for MacO
 ### Extensibility  
 I believe the main constraint when it comes to the forward or backwards compatibility with other systems would be dependent on whether the functionality included within the software's construction is still intact in the newer (or older) version. If later versions changed a method or removed a method, some sort of fix would need to be added to address for it. The same can be said for older versions, which may need adjustment if a newer method is used that does not exist in the previous versions.  
 ### Development Process Constraints  
-The software development environment will likely be Visual Studio, IntelliJ or some equivalent IDE, primarily focusing on the development of a Windows application. The IDE does not have to be Visual Studio, so if a better alternative is found or is suggested, then that may be used instead.  
+The software development environment will likely be Visual Studio, IntelliJ, or some equivalent IDE, primarily focusing on the development of a Windows application. The IDE does not have to be Visual Studio, so if a better alternative is found or is suggested, then that may be used instead.  
 # System Models  
 ### Data Flow Model  
 ![image](https://user-images.githubusercontent.com/78099617/199146740-8ae61514-200f-45b8-9afe-b3a6e6101a46.png)
@@ -159,9 +159,9 @@ You also mention something about randomizer integration in your analysis of the 
 * [Would Like to Haves:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#would-like-to-haves) Further clarified the difference between doors and notes to avoid confusion
 * [If Time Allows:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#if-time-allows) Removed 'mobile friendly' as a goal, may be re-added if thought necessary   
 * [User Characteristics:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#user-characteristics) Made wording more professional
-* [Communications Interface:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
-* [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
-* [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
-* [Portability:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
-* [Extensibility:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
-* [Development Process Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#)
+* [Communications Interface:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#communications-interface)
+* [Hardware Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#hardware-constraints)
+* [Maintenance:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#maintenance)
+* [Portability:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#portability)
+* [Extensibility:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#extensibility)
+* [Development Process Constraints:](https://github.com/jammsilv/PracticumProject/wiki/System-Requirements-Specification#development-process-constraints)
