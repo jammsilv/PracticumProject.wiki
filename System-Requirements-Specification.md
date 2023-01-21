@@ -24,7 +24,7 @@ The potential users that may be consulted for the making of this program would b
 ### Similar System Information
 Based on the wording of this section, there is no other system that this should be interacting with to function, as it should be a standalone program. Now, if functionality for reading the rom and creating a map from it were to be added, then some outside program may be needed to interface with the program as I am not sure how feasible it is to make a map from the rom data over just uploading a picture to use for it instead. Other than that situation, I cannot foresee many scenarios where this would need to interface using another program or being a part of another program.  
 ### User Characteristics 
-The user characteristics are fairly lax overall, as the program is being made with a focus on people who are able to operate programs but not necessarily need super in depth knowledge on computers for it to function well. The main thing that would be tricky would be the actual playthrough of the game, rather than the operation of this program (optimally).
+The user characteristics are fairly minimal, as the program is being made with a focus on people who are able to operate programs of a similar nature while also avoiding having a confusing and complex functionality. The program should be easy for people to use, leave the actual game this is being used with to be the true challenge.
 # Functional Requirements
 ### Adding Images
 • Description  
@@ -113,12 +113,12 @@ A GUI would be necessary for the main screen of the application, and possibly a 
 ### Hardware Interfaces  
 As far as I am aware, no hardware interfaces should be needed for this program to function.  
 ### Communications Interfaces  
-The program would need an internet connection to be used as it is likely going to be web based, but aside from that it should not need any other network connections.  
+The program should not need to interface with anything outside of the user's system, relying on Java or any other dependencies to run the program.  
 ### Software Interfaces  
 Depending on how I want to approach this project, there should not be any major servers or databases that need to be interacted with, other than possibly storing default images in the program itself to be used with the program if the user does not have/does not want to submit their own.  
 # Non-Functional Requirements
 ### Hardware Constraints  
-The hardware that this is expected to be running on is a modern browser, such as Google Chrome, Microsoft Edge, Mozilla Firefox, or any other browser that is up to date. A downloadable program compatible with Windows would be a backup, though ideally it would also support MacOS and Linux.  
+The hardware this program is expected to run on is Windows computers, with MacOS and Linux machines being a possibility later on if the main Windows version makes good progress.   
 ### Performance Requirements  
 The program should be able to load up within a few seconds and not take super long to go between adding things and loading things, with adding things taking 3 seconds at the longest. Loading should not take an incredibly long time and neither should saving, but saving/loading taking longer is more acceptable due to the amount of information that may need to be processed.  
 ### System Environment Constraints   
@@ -128,13 +128,13 @@ Minimal security requirements as no personal data of any kind should need to be 
 ### Reliability  
 The program should be reliable enough to track a randomizer run, save the information, and be able to be loaded later with the possibility of slight bugs and issues. I say this because of the improbability that everything will be made perfectly.  
 ### Maintenance  
-The software will likely be written in a way that shows what each file does by looking at the name, with the main file controlling a lot of the running of the program and the other files acting as support for the main, so changes made within them would carry over to the main when it is called there. This would allow for changes to be made once rather than multiple times, leading to less conflicts in variables and other issues there. Any variables shared between files would be included in the main file and then fetched from the main.  
+The software will likely be written so that sections of code are clear in their function and avoid massive repeats in code. The way this would be accomplished would be through the use of a main file that contains commonly used methods, which would allow for changes to be made once rather than multiple times. This would lead to less conflicts between files and result in a generally more efficient coding structure.  
 ### Portability  
-The program should support most modern browsers, such as Google Chrome, Microsoft Edge, and Mozilla Firefox, and if there is a desktop version, it would ideally support Windows, MacOS, and Linux. Mobile devices would be nice as well, but that would only get added if the time was there.  
+The program should at the minimum support Windows, with further support for MacOS and Linux being possible depending on the state of the Windows build.     
 ### Extensibility  
-I believe the main constraint when it comes to the forward or backwards compatibility with other systems would depend on what was changed between the versions of the web browsers or the OS's, as if something necessary to the program's function were to change then it could break the entire project. Ideally, if there was a change, it would not have an effect on the project as a whole.  
+I believe the main constraint when it comes to the forward or backwards compatibility with other systems would be dependent on whether the functionality included within the software's construction is still intact in the newer (or older) version. If later versions changed a method or removed a method, some sort of fix would need to be added to address for it. The same can be said for older versions, which may need adjustment if a newer method is used that does not exist in the previous versions.  
 ### Development Process Constraints  
-The software development environment will likely be Visual Studio or some equivalent IDE, with a focus being made on web based development of the software and possibly a desktop version for testing/a side release. This testing version would be made for Windows, MacOS, and Linux, assuming it gets a side release, otherwise it would be mainly developed for Windows due to ease of testing. The IDE does not have to be Visual Studio, so if a better alternative is found or is suggested, then that may be used instead.  
+The software development environment will likely be Visual Studio, IntelliJ or some equivalent IDE, primarily focusing on the development of a Windows application. The IDE does not have to be Visual Studio, so if a better alternative is found or is suggested, then that may be used instead.  
 # System Models  
 ### Data Flow Model  
 ![image](https://user-images.githubusercontent.com/78099617/199146740-8ae61514-200f-45b8-9afe-b3a6e6101a46.png)
