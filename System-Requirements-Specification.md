@@ -140,6 +140,7 @@ The software development environment will likely be Visual Studio, IntelliJ, or 
 ![image](https://user-images.githubusercontent.com/78099617/199146740-8ae61514-200f-45b8-9afe-b3a6e6101a46.png)
 ### State Machine Diagram  
 ![image](https://user-images.githubusercontent.com/78099617/199148100-5f2f685b-25b8-4088-ab7d-8babd8acbdd1.png)
+###
 # Operational Scenarios  
 ### Scenario One  
 A user opens the webpage and clicks on the "Create New" option on the main screen. They then type in the name of the map that they want to have it saved as, as well as choosing to upload there own images for the map creation process. Once the creation process finishes, they are sitting on the main screen with the map with the options to add a door, a label, and to open up the side panel for notes to be added. After adding a couple doors, labels, and some notes, the user saves the file and closes the webpage.  
