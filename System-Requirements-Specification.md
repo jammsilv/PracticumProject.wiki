@@ -141,8 +141,10 @@ The software development environment will likely be Visual Studio, IntelliJ, or 
 ### State Machine Diagram  
 ![image](https://user-images.githubusercontent.com/78099617/199148100-5f2f685b-25b8-4088-ab7d-8babd8acbdd1.png)
 ### UML Class Diagram  
-
+![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/UML_class_diagram.png)
 ### UI Design  
+![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/UI_design.png)
+![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/UI_design_main_page.png)
 # Operational Scenarios  
 ### Scenario One  
 A user opens the webpage and clicks on the "Create New" option on the main screen. They then type in the name of the map that they want to have it saved as, as well as choosing to upload there own images for the map creation process. Once the creation process finishes, they are sitting on the main screen with the map with the options to add a door, a label, and to open up the side panel for notes to be added. After adding a couple doors, labels, and some notes, the user saves the file and closes the webpage.  
