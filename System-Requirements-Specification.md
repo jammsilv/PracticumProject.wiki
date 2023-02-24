@@ -139,9 +139,11 @@ The software development environment will likely be Visual Studio, IntelliJ, or 
 ### Data Flow Model  
 ![image](https://user-images.githubusercontent.com/78099617/199146740-8ae61514-200f-45b8-9afe-b3a6e6101a46.png)
 ### State Machine Diagram  
-![image](https://user-images.githubusercontent.com/78099617/199148100-5f2f685b-25b8-4088-ab7d-8babd8acbdd1.png)
+![image](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/updated_state_machine_diagram.png)
 ### UML Class Diagram  
 ![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/UML_class_diagram.png)
+### System Architecture Design
+![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/system_architecture_diagram.png)
 ### UI Design  
 ![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/UI_design.png)
 ![](https://github.com/jammsilv/PracticumProject/blob/main/wiki/images/UI_design_main_page.png)
