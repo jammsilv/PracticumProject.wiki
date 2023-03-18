@@ -9,7 +9,8 @@ The potential users that may be consulted for the making of this program would b
 • Image adding functionality  
 • Ability to save/load locally, so data can be saved and then accessed again at a later time  
 • Ability to add notes, so that info can be stored alongside the image currently being selected  
-• Be able to append notes along the side of the window, would likely be used if doors weren't enough or were unable to be added to the program  
+• Ability to edit notes if changes need to be made to them
+• Ability to delete notes if a note is no longer needed
 #### Would Like to Haves  
 • Ability to add multiple images into one active map (map would be a container, with the images being displayed)  
 • Ability to link images together through “doors”, allowing for easy switching of images  
@@ -20,7 +21,6 @@ The potential users that may be consulted for the making of this program would b
 • Any customization options (This would include stuff like changing the font, adding a background, light/dark mode, increasing font size, stuff that helps the user shape the experience to their will)  
 • The ability to use the rom of all compatible wrap randomizer games to automatically grab the map to be used in the program (See above about Pokemon Emerald map grabbing for more info)  
 • Allow the program to be fully functional (Hopefully a demo program will be done by the end of next semester which should be doable)  
-• Making the project mobile friendly (May not be feasible depending on time span)  
 ### Similar System Information
 Based on the wording of this section, there is no other system that this should be interacting with to function, as it should be a standalone program. Now, if functionality for reading the rom and creating a map from it were to be added, then some outside program may be needed to interface with the program as I am not sure how feasible it is to make a map from the rom data over just uploading a picture to use for it instead. Other than that situation, I cannot foresee many scenarios where this would need to interface using another program or being a part of another program.  
 ### User Characteristics 
