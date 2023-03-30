@@ -1,6 +1,17 @@
 # Test Plan
 ## Unit Tests
-* 
+* Will likely use JUnit to test the following functionality of the MapData Object:
+1. Initializing a Object with each of the various constructors
+2. Setting Images
+3. Getting Images
+4. Adding a Note
+5. Removing a Note
+6. Editing a Note
+7. Getting the list of Note titles
+8. Getting the list of Note content
+9. Getting the Note Title at a point
+10. Getting the Note Content at a point
+11. Getting the current list of Notes
 ## Component Tests
 *
 ## System Tests
