@@ -13,9 +13,15 @@
 10. Getting the Note Content at a point
 11. Getting the current list of Notes
 ## Component Tests
-*
+* Confirm that when the program goes from the new project screen to the main window, everything loads up and the user is not missing any functionality
+* Confirm that when the method to upload an image finishes the map window updates, not displaying a white screen
+* Confirm that deletion and edit are mutually exclusive, not being able to be both on, and overwriting the status of the other if enabled
+* Confirm that the proper window with the correct information is displayed when running into an error
+* Confirm that opening the project displays the correct information from file
+* Confirm that saving the project saves to the location specified by the user
+* Confirm that adding a note to the project adds a label at the correct location, and a label with the correct title in the side bar
 ## System Tests
-*
+* 
 ## User Tests
 Several users will have to do the following to test the program to its fullest:
 * Upload an image to the program
