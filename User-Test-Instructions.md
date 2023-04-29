@@ -1,5 +1,5 @@
 # Hello!
-Thank you for agreeing to help me test out my program (v 0.1)! A good amount needs to be tested before the submission of my code for the project, but I will try to make everything as clear and concise as possible, so as to not take too much of your time. For each step, please write down or message to me what happens (or if nothing happens) as that will help me to determine if the program is working correctly.
+Thank you for agreeing to help me test out my program (v 1.1)! A good amount needs to be tested before the submission of my code for the project, but I will try to make everything as clear and concise as possible, so as to not take too much of your time. For each step, please write down or message to me what happens (or if nothing happens) as that will help me to determine if the program is working correctly.
 
 ## Instructions
 0. Open the Project and click on the "New Map" button.
