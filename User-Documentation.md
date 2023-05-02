@@ -1,5 +1,5 @@
 # Installation
-The software is fairly straightforward to install, all that needs to be done is to run the installer. However, there is not currently a way implemented to add the program to the Start menu or as a shortcut to the desktop, so the user will need to manually go to the default install location (C:\Program Files\Map Tracker\) and either run the program from there or create a shortcut to it. 
+The software is fairly straightforward to install, all that needs to be done is to download and run the latest installer from the releases page. However, there is not currently a way implemented to add the program to the Start menu or as a shortcut to the desktop, so the user will need to manually go to the default install location (C:\Program Files\Map Tracker\) and either run the program from there or create a shortcut to it. 
 # Usage
 Upon starting the program, the user is able to click on the button labeled "Start Program." This will lead to the main window where all the main features of the program are executed. The user has two options upon loading the window:
 * Opening a previous project
